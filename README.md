@@ -1,5 +1,7 @@
 # MoonSec V3 Deobfuscator & Lua Beautifier Bundle
-
+# credits
+Made By Montaser
+dc (xmasfire)
 Pure Python 3, zero-dependency toolkit for deobfuscating MoonSec V3 Lua scripts and renaming/beautifying lifted Lua output.
 
 ## Contents
